@@ -1,0 +1,30 @@
+# 系統檔案
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 編輯器設定
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日誌檔案
+*.log
+npm-debug.log*
+
+# 依賴目錄
+node_modules/
+
+# 建置輸出
+dist/
+build/
+
+# 環境變數
+.env
+.env.local
+
+# 快取
+.cache/
+*.cache
