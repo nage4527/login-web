@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>登入系統</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background">
+        <div class="grid-overlay"></div>
+    </div>
+    
+    <div class="login-container">
+        <div class="login-box">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2"/>
+                        <path d="M 30 50 L 45 65 L 70 35" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h1>系統登入</h1>
+            </div>
+            
+            <form id="loginForm" class="login-form">
+                <div class="input-group">
+                    <label for="username">使用者名稱</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="username" name="username" placeholder="請輸入使用者名稱" autocomplete="off">
+                        <span class="input-border"></span>
+                    </div>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">密碼</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="password" name="password" placeholder="請輸入密碼" autocomplete="off">
+                        <span class="input-border"></span>
+                    </div>
+                </div>
+                
+                <div class="error-message" id="errorMessage"></div>
+                
+                <button type="submit" class="login-button">
+                    <span>登入</span>
+                    <div class="button-glow"></div>
+                </button>
+            </form>
+            
+            <div class="footer-links">
+                <a href="#" class="link">忘記密碼？</a>
+                <a href="#" class="link">註冊帳號</a>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
